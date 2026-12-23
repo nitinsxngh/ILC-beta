@@ -15,7 +15,7 @@ import './index.css';
 import Poadcast from './components/Poadcast';
 import Blog from './components/Blog';
 import People from './components/People';
-import { resumeBuilderUrl } from './config/config';
+import { resumeBuilderUrl, communityFeedUrl } from './config/config';
 import Lanyard from './components/Landyard';
 
 
@@ -109,9 +109,14 @@ function App() {
                 How it works
               </a>
             </div>
-            <a className="btn-outline" href={resumeBuilderUrl}>
-              Get Started
-            </a>
+            <div className="navbar-actions">
+              <a className="btn-outline" href={communityFeedUrl}>
+                Community
+              </a>
+              <a className="btn-outline" href={resumeBuilderUrl}>
+                Sign in
+              </a>
+            </div>
           </nav>
         </div>
       </header>
